@@ -7,7 +7,10 @@ SetCapsLockState, alwaysoff
 
 ; Read Config
 global SciTE := "C:\Program Files\AutoHotkey\SciTE\SciTE.exe"
-global Editor := "C:\Program Files (x86)\Vim\vim82\gvim.exe"
+; 默认编辑器：优先 Sublime Text，兜底 notepad
+global Editor := FileExist("C:\Program Files\Sublime Text\sublime_text.exe")
+	? "C:\Program Files\Sublime Text\sublime_text.exe"
+	: "notepad.exe"
 
 sta = %1%
 if(sta == "startup"){
