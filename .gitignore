@@ -1,0 +1,7 @@
+Example/
+Utils/
+Doc/
+Data/*
+!Data/tray_icon.ico
+*.7z
+Lib/HotString.personal.ahk
